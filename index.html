@@ -28,6 +28,10 @@
   .btn.grey:hover { background: #3f5670; }
   .btn.gh { background: #33475d; margin-top: 8px; font-size: 14px; padding: 10px 0; }
   .btn.gh:hover { background: #3f5670; }
+  .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .btn.alt { background: #1f6feb; }
+  .btn.alt:hover { background: #2f7ffb; }
+  @media (max-width: 860px) { .btn-row { grid-template-columns: 1fr 1fr; gap: 8px; } }
   .sec { background: #131f31; border: 1px solid #22344a; border-radius: 14px; padding: 26px 24px; margin-bottom: 22px; }
   .sec h3 { margin: 0 0 16px; font-size: 18px; }
   .sec ul { margin: 0; padding-left: 20px; color: #9fb3c8; font-size: 15px; line-height: 2.1; }
@@ -55,7 +59,10 @@
       <h2>主 App · 盾卫杀毒</h2>
       <div class="tag">com.shieldscan.av<br>138 MB · 含离线病毒库</div>
       <p>完整版。100 项功能中心、靶子反制、实时监控、深度扫描全在这一个包里。</p>
-      <a class="btn" href="https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-7.0.apk">下载安卓版</a>
+      <div class="btn-row">
+        <a class="btn" href="https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-7.0.apk">立即下载</a>
+        <a class="btn alt" href="https://my.feishu.cn/file/EHRFblYruomQXwxMHMBcBItGnUf">备用下载</a>
+      </div>
       <a class="btn gh" href="https://ghproxy.net/https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-7.0.apk">加速下载</a>
     </div>
 
@@ -80,6 +87,7 @@
     <h3>下载加速</h3>
     <p style="color:#9fb3c8;font-size:15px;line-height:1.95;margin:0 0 16px;">
       GitHub 直连在国内经常几十 KB/s 甚至断流。上面的「加速下载」走公共镜像节点，速度通常能翻几倍。
+      「备用下载」走飞书网盘，不经过 GitHub 和镜像节点，打不开就直接在飞书里下。
       如果某个节点打不开，把下面任意一个前缀拼在 GitHub 原始链接前面，换节点再试。
     </p>
     <ul>
