@@ -50,25 +50,25 @@
 <div class="wrap">
   <header>
     <h1>盾卫杀毒</h1>
-    <div class="ver">7.0 三件套</div>
+    <div class="ver">7.5.4 · 主 App 更新</div>
     <p class="lead">专治锁机病毒、拉满音量、篡改壁纸。<br>装一个，安心用手机。</p>
   </header>
 
   <div class="grid">
     <div class="card">
       <h2>主 App · 盾卫杀毒</h2>
-      <div class="tag">com.shieldscan.av<br>138 MB · 含离线病毒库</div>
-      <p>完整版。100 项功能中心、靶子反制、实时监控、深度扫描全在这一个包里。</p>
+      <div class="tag">com.shieldscan.av<br>4.2 MB · 7.5.4 · 含病毒库</div>
+      <p>完整功能版。100 项功能中心、靶子反制、实时监控、深度扫描、终结/冻结模式全在这一个包里。</p>
       <div class="btn-row">
-        <a class="btn" href="https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-7.0.apk">立即下载</a>
-        <a class="btn alt" href="https://my.feishu.cn/file/EHRFblYruomQXwxMHMBcBItGnUf">备用下载</a>
+        <a class="btn" href="https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.5.4/ShieldScan-7.5.4.apk">立即下载</a>
+        <a class="btn alt" href="https://gh-proxy.com/https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.5.4/ShieldScan-7.5.4.apk">备用下载</a>
       </div>
-      <a class="btn gh" href="https://ghproxy.net/https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-7.0.apk">加速下载</a>
+      <a class="btn gh" href="https://ghproxy.net/https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.5.4/ShieldScan-7.5.4.apk">加速下载</a>
     </div>
 
     <div class="card">
       <h2>护盾版 · 盾卫安全护盾</h2>
-      <div class="tag">com.shieldscan.shield<br>1.8 MB · 轻量无病毒库</div>
+      <div class="tag">com.shieldscan.shield<br>1.8 MB · 轻量无病毒库 · 7.0 版</div>
       <p>只有 1.8 MB，不带离线病毒库，靠行为判定拦锁机。适合低配机、或当主 App 的备份自保。</p>
       <a class="btn" href="https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-Shield-7.0.apk">下载安卓版</a>
       <a class="btn gh" href="https://ghproxy.net/https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-Shield-7.0.apk">加速下载</a>
@@ -77,7 +77,7 @@
     <div class="card">
       <h2>Plus 版 · 盾卫Plus</h2>
       <div class="tag">com.shieldscan.plus<br>138 MB · 7.0.0-PLUS</div>
-      <p>完整版带 Plus 标识，含离线病毒库。和主 App 可同时装，互不覆盖。</p>
+      <p>7.0 时期的完整版带 Plus 标识，含离线病毒库。和主 App 可同时装，互不覆盖。</p>
       <a class="btn" href="https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-Plus-7.0.apk">下载安卓版</a>
       <a class="btn gh" href="https://ghproxy.net/https://github.com/dunwei2026/dunwei2026-.github.io-/releases/download/7.0/ShieldScan-Plus-7.0.apk">加速下载</a>
     </div>
@@ -86,9 +86,8 @@
   <div class="sec">
     <h3>下载加速</h3>
     <p style="color:#9fb3c8;font-size:15px;line-height:1.95;margin:0 0 16px;">
-      GitHub 直连在国内经常几十 KB/s 甚至断流。上面的「加速下载」走公共镜像节点，速度通常能翻几倍。
-      「备用下载」走飞书网盘，不经过 GitHub 和镜像节点，打不开就直接在飞书里下。
-      如果某个节点打不开，把下面任意一个前缀拼在 GitHub 原始链接前面，换节点再试。
+      GitHub 直连在国内经常几十 KB/s 甚至断流。上面的「备用下载」走 gh-proxy 镜像，「加速下载」走 ghproxy 镜像，是两个不同节点，哪个快用哪个；
+      如果两个都打不开，把下面任意一个前缀拼在 GitHub 原始链接前面，换节点再试。
     </p>
     <ul>
       <li>节点一：<span style="color:#e6edf3;">https://ghproxy.net/</span> + 原始链接</li>
@@ -101,7 +100,16 @@
   </div>
 
   <div class="sec">
-    <h3>7.0 新增</h3>
+    <h3>7.5.4 更新</h3>
+    <ul>
+      <li>终结模式冻结阶段提速：整轮只开一条 root 会话，不再一个包开一次，几十个包从几分钟压到几秒</li>
+      <li>进程真关闭：强停之后补 kill -9，并实测残留进程数，是真关掉了才报「已关闭」</li>
+      <li>锁机样本入库：全屏盖屏 + 锁音量变种的锁机包直接判死，前台自动拦截</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h3>7.0 主要功能</h3>
     <ul>
       <li>100 项功能中心：系统信息、垃圾清理、网络诊断、隐私检查、系统控制、显示调节、调试工具、设备档案</li>
       <li>靶子反制：识别冒名攻击包，撤掉它的悬浮窗和 Shizuku 授权，可冻结、可卸载</li>
@@ -114,7 +122,7 @@
     <h3>安装说明</h3>
     <ol>
       <li>点上面的按钮下载 APK，手机会提示「未知来源」——在系统设置里允许浏览器或文件管理器安装即可。</li>
-      <li>三个包名不同，可以同时安装，不会互相覆盖，也不会互相顶掉数据。</li>
+      <li>三个包名不同，可以同时安装，不会互相覆盖，也不会互相顶掉数据；7.5.4 直接覆盖安装旧的盾卫杀毒即可。</li>
       <li>第一次打开会申请悬浮窗、无障碍等权限，不给权限部分拦截功能用不起来。</li>
       <li>要系统级拦截需要 root 或 Shizuku 授权，普通权限能用的功能不受影响。</li>
     </ol>
@@ -130,7 +138,7 @@
   </div>
 
   <footer>
-    盾卫杀毒 ShieldScan · 7.0<br>
+    盾卫杀毒 ShieldScan · 7.5.4<br>
     本页所有安装包均为本地构建、自签名，未上架应用商店。
   </footer>
 </div>
